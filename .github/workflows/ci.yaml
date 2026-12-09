@@ -8,7 +8,7 @@ on:
 jobs:
 
   mage:
-    uses: coopnorge/mage/.github/workflows/mage.yaml@v0.48.2
+    uses: coopnorge/mage/.github/workflows/mage.yaml@v0.49.0
     permissions:
       contents: read
       id-token: write
