@@ -3,7 +3,7 @@ module github.com/coopnorge/go-masker-lib
 go 1.27.4
 
 require (
-	github.com/coopnorge/mage v0.51.0
+	github.com/coopnorge/mage v0.53.0
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
 )
