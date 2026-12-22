@@ -1,6 +1,6 @@
 module github.com/coopnorge/go-masker-lib
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/coopnorge/mage v0.53.0
